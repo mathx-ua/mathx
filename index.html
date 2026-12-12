@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>mathx — репетиторський центр з математики</title>
+<meta name="claude:search" content="Сайт репетиторського центру mathx в Україні: математика для 5–11 класів і підготовка до НМТ. Фіолетовий логотип із літерою X, на фоні візерунок із маленьких логотипів. Є програма за класами, формат занять, вартість (пробне заняття безкоштовне) і посилання на Telegram. Схожий на лендинг приватних репетиторів.">
+<style>
+:root{
+  --bg:#faf9fd;--surface:#ffffff;--text:#1b1936;--muted:#5d5a78;--line:#e3e0f1;
+  --accent:#3d3587;--accent-text:#ffffff;--x:#8479dc;--warm:#f9c87a;--soft:#efedfb;--wp:.09;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#13112a;--surface:#1c1a38;--text:#efeefb;--muted:#a9a6c7;--line:#2e2b52;
+    --accent:#8479dc;--accent-text:#13112a;--soft:#221f46;--wp:.14;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#13112a;--surface:#1c1a38;--text:#efeefb;--muted:#a9a6c7;--line:#2e2b52;
+  --accent:#8479dc;--accent-text:#13112a;--soft:#221f46;--wp:.14;color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wallpaper{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:var(--wp)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text)}
+.brand svg{width:38px;height:38px}
+.word{font-size:26px;letter-spacing:-.03em;line-height:1}
+.word b{font-weight:400;color:var(--x)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover{color:var(--text)}
+.hero{padding:36px 0 48px;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.tag{display:inline-block;background:var(--soft);color:var(--accent);padding:4px 12px;border-radius:99px;font-size:14px;font-weight:600}
+h1{font-size:clamp(30px,5.5vw,50px);line-height:1.12;margin:18px 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--warm) 62%);color:var(--text)}
+.lead{font-size:19px;color:var(--muted);max-width:560px;margin:0}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:13px 24px;border-radius:12px;text-decoration:none;font-weight:600;margin:24px 8px 0 0}
+.btn.alt{background:transparent;color:var(--text);border:1.5px solid var(--line)}
+.bigmark{text-align:center}
+.bigmark svg{width:min(240px,60%);height:auto;filter:drop-shadow(0 16px 30px rgba(61,53,135,.28))}
+.bigmark .word{font-size:46px;margin-top:14px}
+.bigmark small{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+section{padding:36px 0}
+h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:20px}
+.grade{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:16px}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--warm);color:#1b1936;font-weight:700;display:grid;place-items:center}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px 24px}
+.contact p{margin:8px 0}
+.contact a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--warm)}
+.contact a:hover{border-bottom-color:var(--accent)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.bigmark{order:-1}.bigmark svg{width:130px}.bigmark .word{font-size:34px}}
+@media(max-width:560px){nav{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="lg">
+      <rect width="400" height="400" rx="95" fill="#3d3587"/>
+      <path d="M104 104L296 296" stroke="#fff" stroke-width="38" stroke-linecap="round"/>
+      <path d="M104 296L296 104" stroke="#f9c87a" stroke-width="38" stroke-linecap="round"/>
+      <circle cx="296" cy="104" r="20" fill="#fff"/>
+    </g>
+    <pattern id="wp" width="170" height="170" patternUnits="userSpaceOnUse">
+      <g transform="translate(14 14) scale(.16)"><use href="#lg"/></g>
+      <g transform="translate(99 99) rotate(-14 32 32) scale(.16)"><use href="#lg"/></g>
+    </pattern>
+  </defs>
+</svg>
+<svg class="wallpaper" aria-hidden="true"><rect width="100%" height="100%" fill="url(#wp)"/></svg>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top" aria-label="mathx">
+      <svg viewBox="0 0 400 400"><use href="#lg"/></svg>
+      <span class="word">math<b>x</b></span>
+    </a>
+    <nav><a href="#programa">Програма</a><a href="#format">Формат</a><a href="#cina">Ціна</a><a href="#kontakty">Контакти</a></nav>
+  </header>
+
+  <div class="hero" id="top">
+    <div>
+      <span class="tag">5–11 класи · підготовка до НМТ</span>
+      <h1>Математика, яку <em>розуміють</em>, а не зубрять</h1>
+      <p class="lead">Репетиторський центр mathx: індивідуальні та міні-групові заняття для школярів 5–11 класів. Від прогалин у базі до впевненого результату на НМТ.</p>
+      <a class="btn" href="https://t.me/mathx21" target="_blank" rel="noopener">Написати в Telegram</a><a class="btn alt" href="#programa">Програма</a>
+    </div>
+    <div class="bigmark">
+      <svg viewBox="0 0 400 400" role="img" aria-label="Логотип mathx"><use href="#lg"/></svg>
+      <div class="word">math<b>x</b></div>
+      <small>репетиторський центр з математики</small>
+    </div>
+  </div>
+
+  <section id="programa">
+    <h2>З ким і над чим працюємо</h2>
+    <p class="sub">Програма підбирається під рівень учня, а не під «середню температуру по класу».</p>
+    <div class="grid">
+      <div class="card">
+        <div class="grade">5–7 класи</div>
+        <h3>Міцна основа</h3>
+        <ul><li>дії зі звичайними та десятковими дробами</li><li>відсотки, пропорції, рівняння</li><li>початки геометрії</li><li>допомога з домашніми завданнями й контрольними</li></ul>
+      </div>
+      <div class="card">
+        <div class="grade">8–9 класи</div>
+        <h3>Алгебра і геометрія</h3>
+        <ul><li>функції та їхні графіки</li><li>квадратні рівняння й нерівності</li><li>подібність, теорема Піфагора, кола</li><li>підготовка до річного оцінювання</li></ul>
+      </div>
+      <div class="card">
+        <div class="grade">10–11 класи</div>
+        <h3>Підготовка до НМТ</h3>
+        <ul><li>розбір усіх тем, що входять до тесту</li><li>тренування на завданнях у форматі НМТ</li><li>робота з часом і типовими помилками</li><li>пробні тести та аналіз результатів</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="format">
+    <h2>Як проходять заняття</h2>
+    <p class="sub">Онлайн або офлайн: за домовленістю.</p>
+    <div class="steps">
+      <div class="step"><div><strong>Пробне заняття.</strong> Знайомимось, з’ясовуємо рівень і ціль: оцінка в школі чи бал на НМТ.</div></div>
+      <div class="step"><div><strong>План підготовки.</strong> Складаємо маршрут по темах із розкладом до потрібної дати.</div></div>
+      <div class="step"><div><strong>Регулярні заняття.</strong> Пояснення, практика, домашнє завдання з розбором помилок.</div></div>
+      <div class="step"><div><strong>Контроль прогресу.</strong> Короткі тести, зворотний зв’язок учневі та батькам.</div></div>
+    </div>
+  </section>
+
+  <section id="cina">
+    <h2>Вартість</h2>
+    <p class="sub">Коротко про умови.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="grade">Знайомство</div>
+        <h3>Пробне заняття — безкоштовно</h3>
+        <p style="margin:6px 0 0;color:var(--muted)">З’ясуємо рівень і ціль, а ви вирішите, чи підходить вам формат.</p>
+      </div>
+      <div class="card">
+        <div class="grade">Заняття</div>
+        <h3>200 грн / година</h3>
+        <p style="margin:6px 0 0;color:var(--muted)">Вартість однієї години заняття.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakty">
+    <div class="contact">
+      <h2>Запис на пробне заняття</h2>
+      <p class="sub" style="margin-bottom:12px">Напишіть або зателефонуйте, і ми узгодимо зручний час.</p>
+      <p>Телефон: <a href="tel:+380638098162">+380 63 809 81 62</a></p>
+      <p>Telegram: <a href="https://t.me/mathx21" target="_blank" rel="noopener">@mathx21</a></p>
+    </div>
+  </section>
+
+  <footer>© mathx · репетиторський центр з математики · Україна</footer>
+</div>
+</body>
+</html>
